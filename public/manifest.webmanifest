@@ -1,0 +1,10 @@
+{
+  "name": "Manoj Beeresh S — Application Security Portfolio",
+  "short_name": "Manoj Beeresh S",
+  "description": "Portfolio of Manoj Beeresh S, focused on application security, web and API security, and VAPT.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [{ "src": "/img/avatar.png", "sizes": "1024x1024", "type": "image/png" }]
+}
