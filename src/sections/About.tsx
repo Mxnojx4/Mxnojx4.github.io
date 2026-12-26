@@ -98,7 +98,12 @@ export function About() {
                 ))}
               </ul>
 
-              <h3 className="mt-8 font-display text-lg font-extrabold">Certifications &amp; Training</h3>
+            </div>
+          </TiltCard>
+
+          <TiltCard strength={4} className="mt-8">
+            <div className="relative rounded-3xl border-2 border-dashed border-(--color-ink)/15 bg-(--color-canvas-raised) p-7 shadow-[8px_10px_0_0_oklch(0.10_0.03_290)]">
+              <h3 className="font-display text-lg font-extrabold">Certifications &amp; Training</h3>
               <ul className="mt-4 space-y-2 text-sm text-(--color-ink)/80">
                 {CERTS.map((c) => (
                   <li key={c} className="flex gap-2">
@@ -108,7 +113,12 @@ export function About() {
                 ))}
               </ul>
 
-              <h3 className="mt-8 font-display text-lg font-extrabold">Achievements &amp; Profiles</h3>
+            </div>
+          </TiltCard>
+
+          <TiltCard strength={4} className="mt-8">
+            <div className="relative rounded-3xl border-2 border-dashed border-(--color-ink)/15 bg-(--color-canvas-raised) p-7 shadow-[8px_10px_0_0_oklch(0.10_0.03_290)]">
+              <h3 className="font-display text-lg font-extrabold">Achievements &amp; Profiles</h3>
               <ul className="mt-4 space-y-2 text-sm text-(--color-ink)/80">
                 {ACHIEVEMENTS.map((a) => (
                   <li key={a} className="flex gap-2">
